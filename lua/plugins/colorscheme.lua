@@ -33,8 +33,19 @@ return {
   },
   {
     "wtfox/jellybeans.nvim",
-    lazy = false,
+    lazy = true,
     priority = 1000,
     opts = {},
+  },
+  {
+    "filipjanevski/0x96f.nvim",
+    priority = 1000,
+    lazy = false,
+    config = function()
+      require("0x96f").setup()
+      local theme = require "0x96f"
+      theme.colors.bg = "#1E1C1F" -- 0x96f darker
+      theme.setup()
+    end,
   },
 }

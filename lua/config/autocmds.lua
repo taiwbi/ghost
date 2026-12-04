@@ -217,8 +217,8 @@ au("ColorScheme", {
 })
 
 vim.g.theme_sync = {
-  dark = { colorscheme = "jellybeans-mono" },
-  light = { colorscheme = "jellybeans-mono-light" },
+  dark = { colorscheme = "0x96f" },
+  light = { colorscheme = "0x96f" },
   highlights = {
     vague = {
       dark = {
