@@ -240,12 +240,12 @@ vim.g.theme_sync = {
     },
     gruvbox = {
       dark = {
-        SignColumn = { bg = "#282828" },
-        FoldColumn = { bg = "#282828" },
+        SignColumn = { bg = "#1D2021" },
+        FoldColumn = { bg = "#1D2021" },
       },
       light = {
-        SignColumn = { bg = "#F9F5D7" },
-        FoldColumn = { bg = "#F9F5D7" },
+        SignColumn = { bg = "#F2E5BC" },
+        FoldColumn = { bg = "#F2E5BC" },
       },
     },
     kanagawa = {
