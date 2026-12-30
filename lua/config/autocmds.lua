@@ -217,8 +217,8 @@ au("ColorScheme", {
 })
 
 vim.g.theme_sync = {
-  dark = { colorscheme = "0x96f" },
-  light = { colorscheme = "0x96f" },
+  dark = { colorscheme = "gruvbox" },
+  light = { colorscheme = "gruvbox" },
   highlights = {
     vague = {
       dark = {

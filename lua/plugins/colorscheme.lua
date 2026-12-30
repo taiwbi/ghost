@@ -17,7 +17,7 @@ return {
   { "dgox16/oldworld.nvim", lazy = true, priority = 1000 },
   {
     "ellisonleao/gruvbox.nvim",
-    lazy = true,
+    lazy = false,
     priority = 1000,
     opts = { contrast = vim.o.background == "dark" and "hard" or "soft" },
   },
@@ -40,7 +40,7 @@ return {
   {
     "filipjanevski/0x96f.nvim",
     priority = 1000,
-    lazy = false,
+    lazy = true,
     config = function()
       require("0x96f").setup()
       local theme = require "0x96f"
